@@ -1,0 +1,70 @@
+body {
+    color:white;
+    background: black;
+    margin: 0px;
+    font-family: "Metamorphous", serif;
+    margin-bottom: 100px;
+}
+header{
+    border-bottom: solid 2px rgb(3, 15, 126);
+    padding: 20px;
+    font-size: 32;
+    color: rgb(3, 15, 126)
+}
+
+.chamada{
+    background: rgb(131, 6, 6);
+    padding-bottom: 80px;
+    padding-top: 80px;
+    display: flex;
+    justify-content: center;
+}
+
+.chamada-texto{
+    margin-right: 5%;
+}
+
+h1{
+    font-size: 40px;
+}
+
+p{
+    font-size: 20px;
+}
+
+img{
+    height: 200px;
+}
+
+.sistemas{
+    display: flex;
+    overflow-x: auto;
+    gap: 10px;
+}
+
+.outros{
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.principal{
+    height: 350px;
+}
+
+
+.outros img{
+    opacity: 0.5;
+}
+
+.outros img:hover{
+    opacity: 1.0;
+    border: 2px solid yellow;
+}
+
+.outros h2{
+    color: rgb(3, 15, 126)
+}
+
+.sistemas{
+    margin-top: 50px;
+}
